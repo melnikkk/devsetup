@@ -1,0 +1,16 @@
+onboarding = false
+
+[ui]
+agent_panel_sort = "spaces"
+
+[keys]
+prefix=["`", "]"]
+next_workspace="prefix+down"
+previous_workspace="prefix+up"
+next_tab = "prefix+right"
+previous_tab = "prefix+left"
+cycle_pane_next = "prefix+shift+right"
+cycle_pane_previous = "prefix+shift+left"
+new_tab = "prefix+t"
+new_workspace = "prefix+w"
+goto = ["prefix+g", "cmd+k"]
