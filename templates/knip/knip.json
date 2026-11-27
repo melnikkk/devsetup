@@ -1,0 +1,36 @@
+{
+  "$schema": "https://unpkg.com/knip@latest/schema.json",
+  "entry": [
+    "src/catalog/src/prod/index.tsx",
+    "src/catalog-items-list/src/prod/index.tsx",
+    "src/catalog-picker/src/prod/index.tsx",
+    "src/catalog-picker/src/prod/types/index.ts",
+    "src/catalog-picker-qbo/src/prod/index.tsx",
+    "src/catalog-picker-qbo/src/prod/types/index.ts",
+    "src/catalog-product-form/src/prod/index.tsx",
+    "src/catalog-product-form/src/prod/types/index.ts",
+    "src/catalog-autocomplete/src/prod/index.tsx",
+    "src/catalog-bundle-form/src/prod/index.tsx",
+    "src/catalog-picker-shared/src/prod/types/index.ts",
+    "config/webpack/*.mjs"
+  ],
+  "project": ["src/**/*.{ts,tsx}", "config/**/*.{mjs,ts}"],
+  "ignore": [
+    "src/**/dev/**",
+    "src/**/prod/**",
+    "**/analytics/**",
+    "@types/i18n-config/**"
+  ],
+  "ignoreDependencies": [
+    "@swc/core",
+    "@swc/core-linux-arm64-musl",
+    "@swc/core-linux-x64-musl",
+    "dnd-core",
+    "jest-environment-jsdom"
+  ],
+  "ignoreBinaries": ["nodemon", "integration-tests/playwright.config.js"],
+  "ignoreUnresolved": [
+    "react-router/dist/development/index.js",
+    "react-router/dist/development/dom-export.js"
+  ]
+}
