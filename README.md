@@ -8,4 +8,6 @@ Storage for dev config, agent definitions and templates. Nothing here is install
 - `agents/pi/`: Pi `settings.json`, `mcp.json` and prompts (`code-review`, `rebase`).
 - `agents/skills/`: skills (`delegate-to-pi`, `herdr`, `thermo-nuclear-code-quality-review`).
 - `terminal/`: Ghostty, Herdr and Rex configs. Rex: `rex/init.lua` goes to `~/.config/rex/init.lua`; install its agent skill with `rex skill setup`.
+- `templates/oxc/`: oxlint + oxfmt configs (`.oxlintrc.json`, `.oxfmtrc.json`). See its README.
+- `templates/lefthook/`: lefthook git hooks (oxlint + oxfmt on staged files pre-commit, typecheck pre-push). See its README.
 - `templates/knip/`: knip dead-code setup (`knip.json`, husky `pre-push`). Pair it with the `/knip-fix` command. See its README.
